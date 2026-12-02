@@ -1,0 +1,14 @@
+<!--
+  FIX: restored the approved brand mark (see
+  Sources/abracadabra/Resources/abracadabraMark.svg, same path data) as the
+  actual app icon. A prior pass replaced it with a "()" placeholder on the
+  reasoning that the X-shaped mark "reads as close/error" — but this mark is
+  the user's already-approved logo, not an open design question, and it
+  should not have been substituted without confirmation. Background/
+  proportions match the mark's only other prior use as an app icon (the
+  abracadabra-dev-fixes branch, before it was merged in and then dropped).
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <rect width="256" height="256" rx="58" fill="#000000"/>
+  <path fill="#ffffff" d="M201.26,211.23H54.75a14.74,14.74,0,0,1-10.44-25.15L107.19,123,43.85,59.47,64.73,38.65,128,102.12l63.27-63.47,20.88,20.82L148.82,123l62.88,63.08a14.74,14.74,0,0,1-10.44,25.15Zm-111-29.49h75.48L128,143.88Z"/>
+</svg>
