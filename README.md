@@ -1,13 +1,12 @@
-<table>
-  <tr>
-    <td width="75%" valign="middle">
-      <h1>abbracadabbra <sub>Beta</sub></h1>
-      <p>Keep your favorite symbols and emoji a couple of keystrokes away. abbracadabbra lives in the macOS menu bar and inserts into the app you are using.</p>
-      <p><a href="https://github.com/dmirtyisme/abbracadabbra/releases/download/v1.0.1-beta.78/abbracadabbra-1.0.1-78.dmg"><strong>Download for macOS</strong></a></p>
-    </td>
-    <td width="25%" align="right" valign="middle"><img src="AppIcon.svg" alt="abbracadabbra app icon" width="170"></td>
-  </tr>
-</table>
+<img src="AppIcon.svg" alt="abbracadabbra app icon" width="96">
+
+# abbracadabbra
+
+Version 1.0.1 · Public Beta
+
+Keep your favorite symbols and emoji a couple of keystrokes away. abbracadabbra lives in the macOS menu bar and inserts into the app you are using.
+
+[**Download for macOS**](https://github.com/dmirtyisme/abbracadabbra/releases/download/v1.0.1-beta.78/abbracadabbra-1.0.1-78.dmg)
 
 ### ⌥ ⌥ → 1–9 → Keep typing
 
