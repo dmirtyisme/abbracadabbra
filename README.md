@@ -1,12 +1,17 @@
-<p align="center"><img src="AppIcon.svg" alt="abbracadabbra app icon" width="96"></p>
+<table>
+  <tr>
+    <td width="75%" valign="middle">
+      <h1>abbracadabbra <sub>Beta</sub></h1>
+      <p>Keep your favorite symbols and emoji a couple of keystrokes away. abbracadabbra lives in the macOS menu bar and inserts into the app you are using.</p>
+      <p><a href="https://github.com/dmirtyisme/abbracadabbra/releases/download/v1.0.1-beta.78/abbracadabbra-1.0.1-78.dmg"><strong>Download for macOS</strong></a></p>
+    </td>
+    <td width="25%" align="right" valign="middle"><img src="AppIcon.svg" alt="abbracadabbra app icon" width="170"></td>
+  </tr>
+</table>
 
-# abbracadabbra · Beta
+### ⌥ ⌥ → 1–9 → Keep typing
 
-[Download for macOS](https://github.com/dmirtyisme/abbracadabbra/releases/download/v1.0.1-beta.78/abbracadabbra-1.0.1-78.dmg)
-
-abbracadabbra keeps your favorite symbols and emoji a couple of keystrokes away. It lives in the menu bar and opens a small panel over the app you are using, so you can insert a character and keep typing.
-
-**How it works:** Press Option twice → choose a numbered symbol or emoji → keep typing. You can click a slot instead of pressing its number.
+Press Option twice to open the panel, then press a number to insert its symbol or emoji. You can also click a slot.
 
 ## What you can do
 
@@ -30,9 +35,9 @@ These are plans, not features of this beta.
 - macOS 27 or later.
 - Accessibility permission for the app to insert content into other apps.
 
-## Install
+## Installation
 
-1. Download the DMG from the latest pre-release.
+1. [Download the DMG](https://github.com/dmirtyisme/abbracadabbra/releases/download/v1.0.1-beta.78/abbracadabbra-1.0.1-78.dmg).
 2. Open the DMG and drag **abbracadabbra** to **Applications**.
 3. Open the app from Applications. Its icon appears in the menu bar; it does not stay in the Dock.
 4. Follow the tutorial and grant the requested macOS permission. If macOS asks you to reopen the app after granting access, do so.
