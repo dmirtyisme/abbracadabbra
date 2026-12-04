@@ -12,6 +12,20 @@ Keep your favorite symbols and emoji a couple of keystrokes away. abbracadabbra 
 
 Press Option twice to open the panel, then press a number to insert its symbol or emoji. You can also click a slot.
 
+## The panel
+
+Symbols · Simple style
+
+![The Symbols Bank in Simple style](images/panel-simple-regular-symbols.png)
+
+Emoji · Simple style
+
+![The Emoji Bank in Simple style](images/panel-simple-regular-emoji.png)
+
+Symbols · Physical style
+
+![The Symbols Bank in Physical style](images/panel-physical-regular-symbols.png)
+
 ## What you can do
 
 - Open the panel with the default double Option shortcut, or from the menu bar.
