@@ -22,6 +22,11 @@ Emoji · Physical style
 
 ![The Emoji Bank in Physical style](images/panel-physical-regular-emoji.png)
 
+<details>
+<summary>See Simple style</summary>
+
+<br>
+
 Symbols · Simple style
 
 ![The Symbols Bank in Simple style](images/panel-simple-regular-symbols.png)
@@ -29,6 +34,8 @@ Symbols · Simple style
 Emoji · Simple style
 
 ![The Emoji Bank in Simple style](images/panel-simple-regular-emoji.png)
+
+</details>
 
 ## What you can do
 
