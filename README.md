@@ -14,6 +14,14 @@ Press Option twice to open the panel, then press a number to insert its symbol o
 
 ## The panel
 
+Symbols · Physical style
+
+![The Symbols Bank in Physical style](images/panel-physical-regular-symbols.png)
+
+Emoji · Physical style
+
+![The Emoji Bank in Physical style](images/panel-physical-regular-emoji.png)
+
 Symbols · Simple style
 
 ![The Symbols Bank in Simple style](images/panel-simple-regular-symbols.png)
@@ -21,10 +29,6 @@ Symbols · Simple style
 Emoji · Simple style
 
 ![The Emoji Bank in Simple style](images/panel-simple-regular-emoji.png)
-
-Symbols · Physical style
-
-![The Symbols Bank in Physical style](images/panel-physical-regular-symbols.png)
 
 ## What you can do
 
